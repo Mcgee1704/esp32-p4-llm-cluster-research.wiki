@@ -13,7 +13,7 @@ This page records unresolved questions and candidate work. It is not a claim tha
 | Simulation | Fresh two-board/master-only predictions checked | Real third node and wider prospective workloads |
 | Recovery | Normal updates/restoration and busy-worker fallback | Interrupted OTA, cable/power faults and endurance |
 | Board 1 | Visible identity, Rev2.0 and assembly observations | Exact parts and electrical/peripheral qualification |
-| Board 2 | Earlier software/runtime evidence only | Visual identification explicitly deferred |
+| Board 2 | Earlier software/runtime evidence plus owner report of no differences from Board 1 | Independent component/marking inspection and electrical/peripheral qualification |
 | Onboarding | Design reviewed | Automatic factory installation, discovery and membership |
 | Security | Shared-key local lab prototype | A production security design and acceptance |
 
@@ -25,7 +25,7 @@ This page records unresolved questions and candidate work. It is not a claim tha
 4. **Validate scaling on real hardware when available.** Freeze a third-node prediction and implement the required scheduler explicitly; do not promote the simulator to a measured cluster.
 5. **Close Board 1 component/electrical questions when evidence is available.** Identify the supply equipment and U2/PoE assembly, then use a defined measurement plan. Photos alone cannot close these items.
 
-Board 2 is intentionally outside the current photo-identification work. No duplicate request for Board 1 pictures is needed to confirm findings already visible.
+Board 2's earlier deferral is lifted for the descriptive record: the [owner comparison](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Hardware-and-Board-2) is documented. No independent Board 2 photo review or new test is claimed. No duplicate photo request is needed merely to record that statement. Independent verification and unresolved measurements remain separate follow-up work.
 
 ## Automatic onboarding remains a design
 

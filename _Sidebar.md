@@ -8,7 +8,8 @@
 - [Models and text quality](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Models-and-text-quality)
 - [Simulation and scaling](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Simulation-and-scaling)
 - [Hardware and Board 1](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Hardware-and-Board-1)
+- [Hardware and Board 2](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Hardware-and-Board-2)
 - [Firmware and reproducibility](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Firmware-and-reproducibility)
 - [Limitations and next steps](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Limitations-and-next-steps)
 
-Evidence cutoff: 30 October 2026. Research snapshot v9; Board 1 visual review included.
+Evidence cutoff: 30 October 2026. Research snapshot v9; Board 1 visual review and Board 2 owner comparison included.

@@ -1,6 +1,6 @@
 # Hardware and Board 1
 
-This page combines the **historical software/runtime setup** with a **new visual identification record for Board 1**. The evidence types and dates remain separate. Board 2's visual identification is deferred at the owner's request.
+This page combines the **historical software/runtime setup** with a **new visual identification record for Board 1**. The evidence types and dates remain separate. Board 2 now has a separate [owner-reported comparison](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Hardware-and-Board-2); no independent Board 2 photo review was performed.
 
 ## Historical research setup
 
@@ -55,6 +55,6 @@ Source: [board power documentation](https://github.com/Mcgee1704/waveshare-esp32
 
 The available photographs are sufficient to record the PCB revision, visible module families, antenna cable, header, H5 assembly, R12 population, U2 code and speaker presence. Another photograph of those same areas is not currently needed.
 
-Exact U2/PoE component identification, C6 memory/firmware, hidden flash identification, accessory ratings, electrical measurements and full peripheral/endurance/recovery tests remain open. Board 1 findings must not be copied to Board 2. Board 2 work stays deferred.
+Exact U2/PoE component identification, C6 memory/firmware, hidden flash identification, accessory ratings, electrical measurements and full peripheral/endurance/recovery tests remain open. Board 1 photographs remain attributed to Board 1. The owner now reports no differences for Board 2; that statement and its limits are recorded on [Hardware and Board 2](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Hardware-and-Board-2).
 
 For maintained pin tables, manufacturer documents and the complete board checklist, use the [board reference source register](https://github.com/Mcgee1704/waveshare-esp32-p4-wifi6-poe-eth/blob/4912e345487cf12f354f4469e0417a9324b9271d/sources/README.md) rather than treating this Wiki as a second pin-map authority.
