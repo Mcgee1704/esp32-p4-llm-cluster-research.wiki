@@ -14,6 +14,7 @@ The work progressed from a small complete model on each board to genuine approxi
 | Genuine 100M-class shards | Coordinator embeddings/output plus four layers; worker eight layers | Capacity sharing across two boards, one inference lane |
 | Production INT4 byte-pair kernel, firmware 0.9.0 | B1 median 51.184253 → 32.938759 s; B2 55.422124 → 35.668861 s | About 35.6% lower latency on fixed 16-token continuations |
 | Same-kernel TinyBrainBot versus Supra2 | Less than 1% separation in the recorded prefix medians | No reliable speed winner established |
+| Output-cap follow-up | Same24 questions;43 fresh answers +5 explicit EOS reuses; one uncertain-to-clean Tiny judgment | Limited quality benefit with more output work |
 | Prospective QualityV2 | 24 English tasks, 48 fresh answers; both models 0/4 exact-format and 0/4 strict-story successes | Broader evaluation, with substantial quality failures |
 
 Here **B1/B2 are timing-prefix labels**, not Board 1 and Board 2. Paired factors are calculated within recorded blocks; they are not necessarily the ratio of the displayed medians.
@@ -30,7 +31,9 @@ Sources: [early physical studies](https://github.com/Mcgee1704/esp32-p4-llm-clus
 6. INT4 diagnostics informed a production byte-pair kernel. The two 100M candidates were then compared on the same firmware.
 7. QualityV2 introduced fresh frozen tasks, model-label masking and explicit uncertainty. Board 1 photographs separately improved the hardware record.
 
-[Full chronology](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/CHRONOLOGY.md) preserves the sequence and individual evidence packages.
+8. Doubled output caps preserved all old prefixes; extra text rarely improved confirmed task success. [Detailed comparison](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Output-cap-sensitivity).
+
+[Full chronology](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/43e09632794364f4f7cea12c7c7d752af35f88b1/docs/CHRONOLOGY.md) preserves the sequence and individual evidence packages.
 
 ## Current conclusion
 

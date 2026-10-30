@@ -49,3 +49,15 @@ QualityV2 was prospective relative to its newly recorded answers. The same assis
 Normal model/firmware updates, restoration and a busy-worker fallback were checked in their respective stages. They do not substitute for power-cut, cable-fault, interrupted-update or endurance acceptance. Accumulated test counts overlap; do not sum them as disjoint tests.
 
 Sources: [measurement methods](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/METHODS.md), [matched-study definitions](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/matched-p4-2026-10-30.md), [QualityV2 protocol and limitations](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/quality-v2-2026-10-30.md) and [historical hardware setup](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/HARDWARE.md).
+
+## Output-cap sensitivity
+
+The subsequent cap study kept the QualityV2 questions, criteria, native inputs,
+artifacts and firmware fixed while doubling only the stopping budgets. All48 old
+token prefixes were preserved. Five previously ended EOS answers were reused
+only after their higher-cap native references remained exactly equal; they are
+not fresh physical trials.43 new quality runs and three new controls make 46 new
+physical streams. Higher-cap ratings were committed before a new balanced model
+label mapping was unsealed. Prior answers/ratings were known to the same author;
+this is neither independent nor fully blind or cap-blinded review. Old ratings
+remain unchanged. See [paired outcomes and limitations](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Output-cap-sensitivity).

@@ -40,7 +40,7 @@ These commands refer to the **research repository**, not this Wiki draft directo
 
 The verifier checks published/historical digests, authored links and figure dependencies, recorded timing/quality arithmetic, INT4 evidence and QualityV2 streams/review commitments. It reproduces stored results, without generating new answers, measuring hardware or independently rerating semantics.
 
-Source: [reproduction guide](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/REPRODUCIBILITY.md) and [offline snapshot verifier](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/tools/verify_public_snapshot.py).
+Source: [reproduction guide](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/43e09632794364f4f7cea12c7c7d752af35f88b1/docs/REPRODUCIBILITY.md) and [offline snapshot verifier](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/43e09632794364f4f7cea12c7c7d752af35f88b1/tools/verify_public_snapshot.py).
 
 ## Fresh inference is a separate workflow
 
@@ -56,4 +56,9 @@ Each recorded application slot is 3 MiB; the 24 MiB model partition begins at 0x
 
 The recorded final 0.9.0 TinyBrainBot restoration is an observation at the end of the study. It is not a live status check.
 
-Sources: [storage and recovery setup](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/HARDWARE.md), [requirements, guards and API guide](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/REPRODUCIBILITY.md) and [final restoration record](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/quality-v2-2026-10-30.md).
+Sources: [storage and recovery setup](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/HARDWARE.md), [requirements, guards and API guide](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/43e09632794364f4f7cea12c7c7d752af35f88b1/docs/REPRODUCIBILITY.md) and [final restoration record](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/quality-v2-2026-10-30.md).
+
+The v10 checker additionally audits doubled-cap streams, old prefixes, five
+explicit EOS reuses, committed-review representations, paired transitions and
+recorded cost arithmetic. It uses saved data only, without independent semantic
+re-rating. The [cap-study page](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Output-cap-sensitivity) links all new evidence.

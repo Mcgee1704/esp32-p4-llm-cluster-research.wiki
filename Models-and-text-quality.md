@@ -70,3 +70,16 @@ No weights, quantizer or inference rule changed. These rates must not be pooled 
 The results support retaining TinyBrainBot as an experimental baseline within this constructed sample. Both candidates still failed every exact-format task and every strict story completion. Neither is a reliable general assistant.
 
 Source: [QualityV2 report](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/docs/quality-v2-2026-10-30.md) and [complete texts, criteria and review notes](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/blob/8486dd00fda59c1c7e44fd6199d7bb029ed71c86/data/quality-v2-2026-10-30/comparison.html).
+
+## Follow-up: doubled output limits
+
+The same 24 questions were tested at 32/96 rather than 16/48 output tokens.
+There were 43 fresh quality streams, five explicitly reused early-EOS answers and
+three fresh controls. No confirmed failure became a confirmed success. Tiny had
+one uncertain-to-clean judgment; Supra gained none. Both still scored 0/4 on exact
+format and strict stories. More tokens exposed additional errors as well as
+finishing sentences. See [the full paired cap comparison](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Output-cap-sensitivity).
+
+## Firmware effects are distinct from model training
+
+The [firmware influence synthesis](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Firmware-influence) separates measured latency, bounded numerical equality, deployable capacity and output stopping policy. Faster execution preserved the checked answers, including their mistakes. The cap study was a request-policy intervention with unchanged firmware, not a new kernel-quality improvement.
