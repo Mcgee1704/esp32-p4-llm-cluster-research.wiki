@@ -1,0 +1,1 @@
+Evidence edition: 30 October 2026 · Research snapshot v9 · [Evidence and measurement limits](https://github.com/Mcgee1704/esp32-p4-llm-cluster-research/wiki/Experimental-methods) · [Board 1 source record](https://github.com/Mcgee1704/waveshare-esp32-p4-wifi6-poe-eth/blob/4912e345487cf12f354f4469e0417a9324b9271d/docs/08-board1-visual-record.md)
